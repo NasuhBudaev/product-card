@@ -63,4 +63,3 @@ const count = getCardsCount(); // Здесь хранится число кот�
 if (count !== null) {
   renderProductCards(cardsData.slice(0, count));
 }
-

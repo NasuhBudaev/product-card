@@ -10,21 +10,120 @@
     <link rel="stylesheet" href="style/clear-list.css">
     <link rel="stylesheet" href="style/title.css">
     <link rel="stylesheet" href="style/products.css">
+    <link rel="stylesheet" href="style/footer.css">
+    <link rel="stylesheet" href="style/modal.css">
   </head>
   <body class="catalog style">
-        <button id="change-color-all-card">Сменить цвет всех карточек</button>
-        <button id="change-color-first-card">Сменить цвет первой карточки</button>
-        <button id="open-google">Открыть сайт Google.com</button>
-        <button id="output-console-log">Вывести сообщение в консоль лог</button>
-        <button class="colored-button_1 colored-button_2">Сменить цвет кнопки</button>
-      <h1 class="title catalog__title">Выбери свой продукт</h1>
-      <ul class="products clear-list">
+    <button id="change-color-all-card">Сменить цвет всех карточек</button>
+    <button id="change-color-first-card">Сменить цвет первой карточки</button>
+    <button id="open-google">Открыть сайт Google.com</button>
+    <button id="output-console-log">Вывести сообщение в консоль лог</button>
+    <button class="colored-button colored-button_green colored-button_blue">Сменить цвет кнопки</button>
+    <h1 class="title catalog__title">Выбери свой продукт</h1>
+            
+    <button class="registration-button" type="button">Регистрация</button>
+    <div class="overlay"></div>
+    <div class="modal">
+      <h2 class="modal__title">Регистрация</h2>
+      <button class="close-modal" type="button">❌︎</button>
+      <form class="" id="registration-form" novalidate>
+      <label class="modal__label" for="reg-firstName">Имя:</label>
+      <input
+        class="modal__input"
+        id="reg-firstName"
+        name="firstName"
+        type="text"
+        placeholder="Иван"
+        required
+        minlength="2"
+      />
+      <label class="modal__label" for="reg-lastName">Фамилия:</label>
+      <input
+        class="modal__input"
+        id="reg-lastName"
+        name="lastName"
+        type="text"
+        placeholder="Иванов"
+        required
+        minlength="2"
+      />
+      <label class="modal__label" for="reg-birthDate">Дата рождения:</label>
+      <input
+        class="modal__input"
+        id="reg-birthDate"
+        name="birthDate"
+        type="date"
+        required
+      />
+      <label class="modal__label" for="reg-login">Логин:</label>
+      <input
+        class="modal__input"
+        id="reg-login"
+        name="login"
+        type="text"
+        placeholder="ivanov"
+        required
+        minlength="3"
+        pattern="[a-zA-Z0-9]+"
+      />
+      <label class="modal__label" for="reg-password">Пароль:</label>
+      <input
+        class="modal__input"
+        id="reg-password"
+        name="password"
+        type="password"
+        placeholder="Минимум 6 символов"
+        minlength="6"
+        required
+      />
+      <label class="modal__label" for="reg-confirm-password">Подтвердите пароль:</label>
+      <input
+        class="modal__input"
+        id="reg-confirm-password"
+        name="confirmPassword"
+        type="password"
+        placeholder="Подтвердите пароль"
+        minlength="6"
+        required
+      />
+      <button class="modal__btn" type="submit">Зарегистрироваться</button>
+    </form>
+    </div>
+    <ul class="products clear-list">
 <!-- Сюда вставляется шаблон карточек -->
-      </ul>
+    </ul>
     <script src="main.js"></script>
     <script src="homework-7.js"></script>
     <script src="homework-8.js"></script>
     <script type="module" src="homework-9.js"></script>
     <script type="module" src="homework-10.js"></script>
+    <script type="module" src="homework-11.js"></script>
+    <footer class="footer">
+      <ul class="footer__data__group footer__mini-links clear-list">
+        <li class="footer__block-of-title">
+          <p class="footer__title">Product Cards</p>
+          <p class="">У нас самые лучшие продукты для кожи!</p>
+        </li>
+        <form id="footer__subscribe-form">
+          <div class="input-box">
+            <p class="request-subscribe">Подпишись на наши акции:</p>
+            <input id="email-input" placeholder="Введи Email..."  type="email" name="email" required>
+            <button class="subscribe-button" type="submit">Подписаться</button>
+          </div>
+        </form>
+        <nav class="menu">
+          <p class="footer__quick-links__title">Быстрые ссылки</p>
+          <ul class="clear-list">
+            <li class="footer__quick-links__text" ><a href="#">Главная</a></li>
+            <li class="footer__quick-links__text" ><a href="#">Магазин</a></li>
+            <li><a href="#">Контакты</a></li>
+          </ul>
+        </nav>
+      </ul>
+      <div class="decor-line">
+        <div class="decor-line__settings"></div>
+      </div>
+      <div class="footer__link">www.product-cards.com©all right reserve</div>
+    </footer>
   </body>
 </html>

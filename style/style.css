@@ -2,6 +2,13 @@
 *::before,
 *::after{
   box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+}     /*!!! ЗАПОМНИ - ЭТО БАЗА. БЕЗ КОТОРОЙ ТВОИ БЛОКИ БУДУТ МОРОСИТЬ КАК ПОСЛЕДНИЕ ТВАРИ !!!*/
+
+@font-face {
+  font-family: Monteserrat;
+  src: url(../fonts/Montserrat-VariableFont_wght.ttf);
 }
 
 .style {
@@ -11,12 +18,10 @@
   line-height: 18px;
 }
 
-.colored-button_2 {
+.colored-button_blue {
   background-color: #0400ff;
 }
 
-.colored-button_1 {
+.colored-button_green {
   background-color: #00FF00;
 }
-
-

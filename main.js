@@ -56,9 +56,9 @@ titleAim.addEventListener('mouseover', function () {        // Для себя: 
 
 // Добавление кнопки которая меняет свои цвета по нажатию на неё
 
-const coloredButton = document.querySelector('.colored-button_1') // Для себя: Поиск определенной кнопки по классу. Хотя можно было и по айди...
+const coloredButton = document.querySelector('.colored-button_green') // Для себя: Поиск определенной кнопки по классу. Хотя можно было и по айди...
 coloredButton.addEventListener('click', changeColors);
 
 function changeColors() {
-  coloredButton.classList.toggle('colored-button_1') // Для себя: скрывает первый класс по нажатию на кнопку оставляя другой класс другого цвета
+  coloredButton.classList.toggle('colored-button_green') // Для себя: скрывает первый класс по нажатию на кнопку оставляя другой класс другого цвета
 }
